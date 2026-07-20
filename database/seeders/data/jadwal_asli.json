@@ -1,0 +1,6002 @@
+[
+  {
+    "kelas": "X 1",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "RISA ARI ANI, SE., M.Pd."
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SUHARTI DIAH N., S.Pd."
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIS NURWANTO, S.Pd."
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "PUJO KUSWORO, S.Pd"
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "ANGGRAETA WEKO H., S.Pd."
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "IRWAN SUTAKA, S.Pd."
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SAID AINUN NUJAB, S.Pd."
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "SRI SUDARSIH, S.Pd."
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "TRI HENI AGUSTINA, S.Kom."
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "FIS",
+    "mapel": "Fisika",
+    "guru_nama": "SITI ASROKAH, S.Pd."
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "KKA",
+    "mapel": "KKA",
+    "guru_nama": "TAUFIQ QURROHMAN, S.Kom."
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "MAGFIROH, S.PdI."
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "BURHANUDIN K., S.Pd."
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "CHRISTIANA P., S.Pd."
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "ANITA KUSUMAWARDANI, S.Pd"
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ERAWATI, S.Pd."
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SUHARTI DIAH N., S.Pd."
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "ROSSY CHANDRA HERANATA, S.Pd"
+  },
+  {
+    "kelas": "X 1",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "ANITA KUSUMAWARDANI, S.Pd"
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "FIS",
+    "mapel": "Fisika",
+    "guru_nama": "SITI ASROKAH, S.Pd."
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIS NURWANTO, S.Pd."
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "MEGA RIYANA, S.Pd."
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "ANGGRAETA WEKO H., S.Pd."
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "RISA ARI ANI, SE., M.Pd."
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "CHRISTIANA P., S.Pd."
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SUHARTI DIAH N., S.Pd."
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SAID AINUN NUJAB, S.Pd."
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PUTRANTO HENDHI W., S.Pd."
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ERAWATI, S.Pd."
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "TRI HENI AGUSTINA, S.Kom."
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "PUJO KUSWORO, S.Pd"
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "IRWAN SUTAKA, S.Pd."
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PUTRANTO HENDHI W., S.Pd."
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "KKA",
+    "mapel": "KKA",
+    "guru_nama": "TAUFIQ QURROHMAN, S.Kom."
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SUHARTI DIAH N., S.Pd."
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "ROSSY CHANDRA HERANATA, S.Pd"
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "SRI SUDARSIH, S.Pd."
+  },
+  {
+    "kelas": "X 2",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "MAGFIROH, S.PdI."
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FATHUL IMAM, S.Pd."
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "TIA RACHMATIKA W., S.Pd."
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "TRI HENI AGUSTINA, S.Kom."
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "MAGFIROH, S.PdI."
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "FIS",
+    "mapel": "Fisika",
+    "guru_nama": "SITI ASROKAH, S.Pd."
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ERAWATI, S.Pd."
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "NUR ROHMAH, S.Pd."
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PUTRANTO HENDHI W., S.Pd."
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "ROSSY CHANDRA HERANATA, S.Pd"
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FATHUL IMAM, S.Pd."
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SAID AINUN NUJAB, S.Pd."
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "SUPRIYADI, S.Pd."
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "RISA ARI ANI, SE., M.Pd."
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "SRI SUDARSIH, S.Pd."
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "PUJO KUSWORO, S.Pd"
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "ANGGRAETA WEKO H., S.Pd."
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIS NURWANTO, S.Pd."
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "KKA",
+    "mapel": "KKA",
+    "guru_nama": "TAUFIQ QURROHMAN, S.Kom."
+  },
+  {
+    "kelas": "X 3",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PUTRANTO HENDHI W., S.Pd."
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "FIS",
+    "mapel": "Fisika",
+    "guru_nama": "MARLINA ERMIATI, S.Pd."
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "KKA",
+    "mapel": "KKA",
+    "guru_nama": "GALIH SATRIA PERMADI, S.Kom"
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "SRI SUDARSIH, S.Pd."
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "A. SAFIQ ALMAHDI, S.Pd"
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "PUJO KUSWORO, S.Pd"
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FATHUL IMAM, S.Pd."
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "TIA RACHMATIKA W., S.Pd."
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SITI NUR ISMA, S.Pd."
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. MASRURI, S.PdI."
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "RISA ARI ANI, SE., M.Pd."
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PUTRANTO HENDHI W., S.Pd."
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "ANGGRAETA WEKO H., S.Pd."
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "TRI HENI AGUSTINA, S.Kom."
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FATHUL IMAM, S.Pd."
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIS NURWANTO, S.Pd."
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "NUR ROHMAH, S.Pd."
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PUTRANTO HENDHI W., S.Pd."
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "SUPRIYADI, S.Pd."
+  },
+  {
+    "kelas": "X 4",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ERAWATI, S.Pd."
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "BURHANUDIN K., S.Pd."
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PUTRANTO HENDHI W., S.Pd."
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIFATUN KASANAH, S.Pd."
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SITI NUR ISMA, S.Pd."
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FATHUL IMAM, S.Pd."
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SRI NUR AENI, S.Pd."
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "KKA",
+    "mapel": "KKA",
+    "guru_nama": "GALIH SATRIA PERMADI, S.Kom"
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "ANGGRAETA WEKO H., S.Pd."
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "TRI HENI AGUSTINA, S.Kom."
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FATHUL IMAM, S.Pd."
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "BHARA MADA OKTAVIARDI, S.Pd."
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. MASRURI, S.PdI."
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PUTRANTO HENDHI W., S.Pd."
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "FIS",
+    "mapel": "Fisika",
+    "guru_nama": "SITI ASROKAH, S.Pd."
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "TIA RACHMATIKA W., S.Pd."
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "A. SAFIQ ALMAHDI, S.Pd"
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "AFIFATUN NASEKHAH, S.Pd."
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ERAWATI, S.Pd."
+  },
+  {
+    "kelas": "X 5",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "SRI SUDARSIH, S.Pd."
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "DIAN NURHIDAYATI, S.Pd."
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SITI NUR ISMA, S.Pd."
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "FIS",
+    "mapel": "Fisika",
+    "guru_nama": "MARLINA ERMIATI, S.Pd."
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PUTRANTO HENDHI W., S.Pd."
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "TRI HENI AGUSTINA, S.Kom."
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PUTRANTO HENDHI W., S.Pd."
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ARI SUPRIHATININGSIH, S.Pd., M.Pd."
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "IIN ROCH KADARWATI, S.Pd."
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "KKA",
+    "mapel": "KKA",
+    "guru_nama": "GALIH SATRIA PERMADI, S.Kom"
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "BURHANUDIN K., S.Pd."
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIFATUN KASANAH, S.Pd."
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "BHARA MADA OKTAVIARDI, S.Pd."
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "A. SAFIQ ALMAHDI, S.Pd"
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "SRI SUDARSIH, S.Pd."
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "SUHARYANTO, S.Pd."
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SRI NUR AENI, S.Pd."
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "IIN ROCH KADARWATI, S.Pd."
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "HERI SULISTIANTO, S.Pd."
+  },
+  {
+    "kelas": "X 6",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. MASRURI, S.PdI."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "BHARA MADA OKTAVIARDI, S.Pd."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "DIANA NILAWATI, S.Pd."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AGUSTIN SUMARLINA, S.Pd."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. MASRURI, S.PdI."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "HERI SULISTIANTO, S.Pd."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "SUHARYANTO, S.Pd."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AGUSTIN SUMARLINA, S.Pd."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "FIS",
+    "mapel": "Fisika",
+    "guru_nama": "MARLINA ERMIATI, S.Pd."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "SRI SUDARSIH, S.Pd."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "TRI HENI AGUSTINA, S.Kom."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "ERAWATI, S.Pd."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIFATUN KASANAH, S.Pd."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SUPRIYADI, S.Pd."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DINA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SUPARNO, S.E."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ARI SUPRIHATININGSIH, S.Pd., M.Pd."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "KKA",
+    "mapel": "KKA",
+    "guru_nama": "GALIH SATRIA PERMADI, S.Kom"
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "DIAN NURHIDAYATI, S.Pd."
+  },
+  {
+    "kelas": "X 7",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DINA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "RIFKI MUSLIM, S.Pd."
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AGUSTIN SUMARLINA, S.Pd."
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "KKA",
+    "mapel": "KKA",
+    "guru_nama": "GALIH SATRIA PERMADI, S.Kom"
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "LATRIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "DIAN NURHIDAYATI, S.Pd."
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SUPARNO, S.E."
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "ARIS NURWANTO, S.Pd."
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "SULISTYOWATI, S.Kom"
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ROSSY CHANDRA HERANATA, S.Pd"
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "DIANA NILAWATI, S.Pd."
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SUPRIYADI, S.Pd."
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "ARIS NURWANTO, S.Pd."
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. NAILUL MUNA, S.PdI."
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "FIS",
+    "mapel": "Fisika",
+    "guru_nama": "MARLINA ERMIATI, S.Pd."
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ARI SUPRIHATININGSIH, S.Pd., M.Pd."
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "HERI SULISTIANTO, S.Pd."
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AGUSTIN SUMARLINA, S.Pd."
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "MEGA RIYANA, S.Pd."
+  },
+  {
+    "kelas": "X 8",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "SUHARYANTO, S.Pd."
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "IRWAN SUTAKA, S.Pd."
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ARI SUPRIHATININGSIH, S.Pd., M.Pd."
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "KKA",
+    "mapel": "KKA",
+    "guru_nama": "MOCH ABU CHOIR, S.Kom"
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "DIAN NURHIDAYATI, S.Pd."
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "FIS",
+    "mapel": "Fisika",
+    "guru_nama": "MARLINA ERMIATI, S.Pd."
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "MEGA RIYANA, S.Pd."
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "SUHARYANTO, S.Pd."
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AFIFATUN NASEKHAH, S.Pd."
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "ARIS NURWANTO, S.Pd."
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ROSSY CHANDRA HERANATA, S.Pd"
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. NAILUL MUNA, S.PdI."
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SAID AINUN NUJAB, S.Pd."
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "LATRIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "RIFKI MUSLIM, S.Pd."
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "YUNITA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "DIANA NILAWATI, S.Pd."
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "SULISTYOWATI, S.Kom"
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "ARIS NURWANTO, S.Pd."
+  },
+  {
+    "kelas": "X 9",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AFIFATUN NASEKHAH, S.Pd."
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "DIANA NILAWATI, S.Pd."
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AFIFATUN NASEKHAH, S.Pd."
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SAID AINUN NUJAB, S.Pd."
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. NAILUL MUNA, S.PdI."
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "ARIS NURWANTO, S.Pd."
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "FIS",
+    "mapel": "Fisika",
+    "guru_nama": "SETYO BUDIYONO, S.Pd."
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "YUNITA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "LATRIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "RIFKI MUSLIM, S.Pd."
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "IRWAN SUTAKA, S.Pd."
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "SULISTYOWATI, S.Kom"
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "DIAN NURHIDAYATI, S.Pd."
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AFIFATUN NASEKHAH, S.Pd."
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "KKA",
+    "mapel": "KKA",
+    "guru_nama": "MOCH ABU CHOIR, S.Kom"
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ROSSY CHANDRA HERANATA, S.Pd"
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "MEGA RIYANA, S.Pd."
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "ARIS NURWANTO, S.Pd."
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "SUHARYANTO, S.Pd."
+  },
+  {
+    "kelas": "X 10",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ARI SUPRIHATININGSIH, S.Pd., M.Pd."
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "MEGA RIYANA, S.Pd."
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "TRI HENI AGUSTINA, S.Kom."
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "IIN ROCH KADARWATI, S.Pd."
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "FIS",
+    "mapel": "Fisika",
+    "guru_nama": "SETYO BUDIYONO, S.Pd."
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "MEGA RIYANA, S.Pd."
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ROSSY CHANDRA HERANATA, S.Pd"
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "IIN ROCH KADARWATI, S.Pd."
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "MAGFIROH, S.PdI."
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "MEGA RIYANA, S.Pd."
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "MEGA RIYANA, S.Pd."
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "ANGGRAETA WEKO H., S.Pd."
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "A. SAFIQ ALMAHDI, S.Pd"
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "MEGA RIYANA, S.Pd."
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "FIS",
+    "mapel": "Fisika",
+    "guru_nama": "SETYO BUDIYONO, S.Pd."
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SAID AINUN NUJAB, S.Pd."
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "MUCHLAS, S.S"
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "LATRIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "MEGA RIYANA, S.Pd."
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "BHARA MADA OKTAVIARDI, S.Pd."
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "MUCHLAS, S.S"
+  },
+  {
+    "kelas": "XI 1",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "SRI KUSTIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SRI NUR AENI, S.Pd."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "A. SAFIQ ALMAHDI, S.Pd"
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "SELVIA ARRAUDHATUN N., S.Pd."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SRI NUR AENI, S.Pd."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SRI NUR AENI, S.Pd."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "LATRIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ROSSY CHANDRA HERANATA, S.Pd"
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "BHARA MADA OKTAVIARDI, S.Pd."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SRI NUR AENI, S.Pd."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SRI NUR AENI, S.Pd."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "MAGFIROH, S.PdI."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "LAKSONO, S.Pd"
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SRI NUR AENI, S.Pd."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SRI NUR AENI, S.Pd."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "IIN ROCH KADARWATI, S.Pd."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "TRI HENI AGUSTINA, S.Kom."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SAID AINUN NUJAB, S.Pd."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SRI NUR AENI, S.Pd."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "ANGGRAETA WEKO H., S.Pd."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "IIN ROCH KADARWATI, S.Pd."
+  },
+  {
+    "kelas": "XI 2",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "SELVIA ARRAUDHATUN N., S.Pd."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "NUR ROHMAH, S.Pd."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "IIN ROCH KADARWATI, S.Pd."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "LATRIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "HERI SULISTIANTO, S.Pd."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "NUR ROHMAH, S.Pd."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "BHARA MADA OKTAVIARDI, S.Pd."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "ANGGRAETA WEKO H., S.Pd."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "SELVIA ARRAUDHATUN N., S.Pd."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "NUR ROHMAH, S.Pd."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "HERI SULISTIANTO, S.Pd."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "LAKSONO, S.Pd"
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "NUR ALIYAH, S.Pd."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "NUR ROHMAH, S.Pd."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "HERI SULISTIANTO, S.Pd."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "MAGFIROH, S.PdI."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "IIN ROCH KADARWATI, S.Pd."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ROSSY CHANDRA HERANATA, S.Pd"
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "HERI SULISTIANTO, S.Pd."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "SELVIA ARRAUDHATUN N., S.Pd."
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "A. SAFIQ ALMAHDI, S.Pd"
+  },
+  {
+    "kelas": "XI 3",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "TRI HENI AGUSTINA, S.Kom."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ARI SUPRIHATININGSIH, S.Pd., M.Pd."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "SRI KUSTIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "MAGFIROH, S.PdI."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FARIDA MARIA U., S.Pd."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ARI SUPRIHATININGSIH, S.Pd., M.Pd."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "TRI HENI AGUSTINA, S.Kom."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AFIFATUN NASEKHAH, S.Pd."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "NUR ALIYAH, S.Pd."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ARI SUPRIHATININGSIH, S.Pd., M.Pd."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FARIDA MARIA U., S.Pd."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "SELVIA ARRAUDHATUN N., S.Pd."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ROSSY CHANDRA HERANATA, S.Pd"
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ARI SUPRIHATININGSIH, S.Pd., M.Pd."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FARIDA MARIA U., S.Pd."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "BHARA MADA OKTAVIARDI, S.Pd."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "LATRIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "ANGGRAETA WEKO H., S.Pd."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FARIDA MARIA U., S.Pd."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AFIFATUN NASEKHAH, S.Pd."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "SELVIA ARRAUDHATUN N., S.Pd."
+  },
+  {
+    "kelas": "XI 4",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "A. SAFIQ ALMAHDI, S.Pd"
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AGUSTIN SUMARLINA, S.Pd."
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. MASRURI, S.PdI."
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "SRI KUSTIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "SUHARYANTO, S.Pd."
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AGUSTIN SUMARLINA, S.Pd."
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "RIFKI MUSLIM, S.Pd."
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PITAYANI, S.Pd"
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIS NURWANTO, S.Pd."
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AGUSTIN SUMARLINA, S.Pd."
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "SUHARYANTO, S.Pd."
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FIRHADI, S.Pd."
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "ANGGRAETA WEKO H., S.Pd."
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AGUSTIN SUMARLINA, S.Pd."
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "SUHARYANTO, S.Pd."
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "A. SAFIQ ALMAHDI, S.Pd"
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FIRHADI, S.Pd."
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "NUR ALIYAH, S.Pd."
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "SUHARYANTO, S.Pd."
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "LATRIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PITAYANI, S.Pd"
+  },
+  {
+    "kelas": "XI 5",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "SETYO BUDIYONO, S.Pd."
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "IIN ROCH KADARWATI, S.Pd."
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FIRHADI, S.Pd."
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "ANGGRAETA WEKO H., S.Pd."
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "TIA RACHMATIKA W., S.Pd."
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "TIA RACHMATIKA W., S.Pd."
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FIRHADI, S.Pd."
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SITI NUR ISMA, S.Pd."
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "SETYO BUDIYONO, S.Pd."
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "TIA RACHMATIKA W., S.Pd."
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "LATRIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PITAYANI, S.Pd"
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "TIA RACHMATIKA W., S.Pd."
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "TIA RACHMATIKA W., S.Pd."
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PITAYANI, S.Pd"
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "A. SAFIQ ALMAHDI, S.Pd"
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "SRI KUSTIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIS NURWANTO, S.Pd."
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Kamis",
+    "urutan": 6,
+    "jam_mulai": "15:30",
+    "jam_selesai": "17:00",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "TIA RACHMATIKA W., S.Pd."
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. MASRURI, S.PdI."
+  },
+  {
+    "kelas": "XI 6",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "RIFKI MUSLIM, S.Pd."
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FARIDA MARIA U., S.Pd."
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "AGUS SUPRIYADI, S.T"
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "A. SAFIQ ALMAHDI, S.Pd"
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "AGUS SUPRIYADI, S.T"
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FARIDA MARIA U., S.Pd."
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PITAYANI, S.Pd"
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FIRHADI, S.Pd."
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. MASRURI, S.PdI."
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FARIDA MARIA U., S.Pd."
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "AGUS SUPRIYADI, S.T"
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIS NURWANTO, S.Pd."
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "LATRIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FARIDA MARIA U., S.Pd."
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "AGUS SUPRIYADI, S.T"
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FIRHADI, S.Pd."
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "ANGGRAETA WEKO H., S.Pd."
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "RIFKI MUSLIM, S.Pd."
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "AGUS SUPRIYADI, S.T"
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SITI NUR ISMA, S.Pd."
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "SRI KUSTIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XI 7",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PITAYANI, S.Pd"
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "NUR SOLIKIN, S.Kom"
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "LATRIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PUTRANTO HENDHI W., S.Pd."
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "NUR SOLIKIN, S.Kom"
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "NUR SOLIKIN, S.Kom"
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "A. SAFIQ ALMAHDI, S.Pd"
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PUTRANTO HENDHI W., S.Pd."
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. NAILUL MUNA, S.PdI."
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "NUR SOLIKIN, S.Kom"
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "NUR ALIYAH, S.Pd."
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "MUHIBBIN, S.Pd"
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "PUJO KUSWORO, S.Pd"
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "NUR SOLIKIN, S.Kom"
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "NUR SOLIKIN, S.Kom"
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "SETYO BUDIYONO, S.Pd."
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AFIFATUN NASEKHAH, S.Pd."
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SITI NUR ISMA, S.Pd."
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ROSSY CHANDRA HERANATA, S.Pd"
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AFIFATUN NASEKHAH, S.Pd."
+  },
+  {
+    "kelas": "XI 8",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "ANGGRAETA WEKO H., S.Pd."
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "TAUFIQ QURROHMAN, S.Kom."
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "ANGGRAETA WEKO H., S.Pd."
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ROSSY CHANDRA HERANATA, S.Pd"
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DINA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "TAUFIQ QURROHMAN, S.Kom."
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FARIDA MARIA U., S.Pd."
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "SELVIA ARRAUDHATUN N., S.Pd."
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "A. SAFIQ ALMAHDI, S.Pd"
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "TAUFIQ QURROHMAN, S.Kom."
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DINA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "AZIS ROMADHON, S.Pd."
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SITI NUR ISMA, S.Pd."
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "TAUFIQ QURROHMAN, S.Kom."
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "DINA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "FARIDA MARIA U., S.Pd."
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "SELVIA ARRAUDHATUN N., S.Pd."
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. NAILUL MUNA, S.PdI."
+  },
+  {
+    "kelas": "XI 9",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "PUJO KUSWORO, S.Pd"
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "MUCHLAS, S.S"
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ROSSY CHANDRA HERANATA, S.Pd"
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AFIFATUN NASEKHAH, S.Pd."
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "MUCHLAS, S.S"
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "MUCHLAS, S.S"
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "PUJO KUSWORO, S.Pd"
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "MUCHLAS, S.S"
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "MUCHLAS, S.S"
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "A. SAFIQ ALMAHDI, S.Pd"
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "AFIFATUN NASEKHAH, S.Pd."
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "MUCHLAS, S.S"
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "MUCHLAS, S.S"
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SITI NUR ISMA, S.Pd."
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "AZIS ROMADHON, S.Pd."
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. NAILUL MUNA, S.PdI."
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "MUCHLAS, S.S"
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "MUCHLAS, S.S"
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "ANGGRAETA WEKO H., S.Pd."
+  },
+  {
+    "kelas": "XI 10",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "LATRIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "CHRISTIANA P., S.Pd."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "SRI KUSTIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "RIFKI MUSLIM, S.Pd."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "CHRISTIANA P., S.Pd."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "CHRISTIANA P., S.Pd."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. NAILUL MUNA, S.PdI."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIFATUN KASANAH, S.Pd."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PITAYANI, S.Pd"
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "CHRISTIANA P., S.Pd."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "CHRISTIANA P., S.Pd."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "BURHANUDIN K., S.Pd."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "DIANA NILAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "CHRISTIANA P., S.Pd."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "CHRISTIANA P., S.Pd."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "Dra. BUDI HARTINI"
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "DIAN NURHIDAYATI, S.Pd."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SARWATUN NISA, S.Pd."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "KIM",
+    "mapel": "Kimia",
+    "guru_nama": "CHRISTIANA P., S.Pd."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PITAYANI, S.Pd"
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SARWATUN NISA, S.Pd."
+  },
+  {
+    "kelas": "XII 1",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "MOCH ABU CHOIR, S.Kom"
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "HERI SULISTIANTO, S.Pd."
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SARWATUN NISA, S.Pd."
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "DIANA NILAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "NUR ROHMAH, S.Pd."
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "DINA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "MOCH ABU CHOIR, S.Kom"
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "BURHANUDIN K., S.Pd."
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "HERI SULISTIANTO, S.Pd."
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "NUR ROHMAH, S.Pd."
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PITAYANI, S.Pd"
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIFATUN KASANAH, S.Pd."
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DINA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "NUR ROHMAH, S.Pd."
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "SRI KUSTIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SARWATUN NISA, S.Pd."
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PITAYANI, S.Pd"
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "DIAN NURHIDAYATI, S.Pd."
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Kamis",
+    "urutan": 6,
+    "jam_mulai": "15:30",
+    "jam_selesai": "17:00",
+    "kode_mapel": "BIO",
+    "mapel": "Biologi",
+    "guru_nama": "NUR ROHMAH, S.Pd."
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "RIFKI MUSLIM, S.Pd."
+  },
+  {
+    "kelas": "XII 2",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. NAILUL MUNA, S.PdI."
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DINA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. NAILUL MUNA, S.PdI."
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "LAKSONO, S.Pd"
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "ANITA KUSUMAWARDANI, S.Pd"
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "ANITA KUSUMAWARDANI, S.Pd"
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIFATUN KASANAH, S.Pd."
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "DIAN NURHIDAYATI, S.Pd."
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "RIFKI MUSLIM, S.Pd."
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DINA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "ANITA KUSUMAWARDANI, S.Pd"
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SARWATUN NISA, S.Pd."
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "SELVIA ARRAUDHATUN N., S.Pd."
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "ANITA KUSUMAWARDANI, S.Pd"
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "ANITA KUSUMAWARDANI, S.Pd"
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "SELVIA ARRAUDHATUN N., S.Pd."
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "BURHANUDIN K., S.Pd."
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SUPRIYADI, S.Pd."
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "ANITA KUSUMAWARDANI, S.Pd"
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "DIANA NILAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "SETYO BUDIYONO, S.Pd."
+  },
+  {
+    "kelas": "XII 3",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SARWATUN NISA, S.Pd."
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "ANITA KUSUMAWARDANI, S.Pd"
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "DIAN NURHIDAYATI, S.Pd."
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PITAYANI, S.Pd"
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DIDIK SUKOCO, S.Pd"
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "DIDIK SUKOCO, S.Pd"
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "TAUFIQ QURROHMAN, S.Kom."
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "DIANA NILAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DIDIK SUKOCO, S.Pd"
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "SRI KUSTIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "RIFKI MUSLIM, S.Pd."
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DIDIK SUKOCO, S.Pd"
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DIDIK SUKOCO, S.Pd"
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. NAILUL MUNA, S.PdI."
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SARWATUN NISA, S.Pd."
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "PITAYANI, S.Pd"
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DIDIK SUKOCO, S.Pd"
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SARWATUN NISA, S.Pd."
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIFATUN KASANAH, S.Pd."
+  },
+  {
+    "kelas": "XII 4",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "BURHANUDIN K., S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ERAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "SELVIA ARRAUDHATUN N., S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SARWATUN NISA, S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ERAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "SRI SUDARSIH, S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "BURHANUDIN K., S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "SRI KUSTIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "SELVIA ARRAUDHATUN N., S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIFATUN KASANAH, S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Selasa",
+    "urutan": 6,
+    "jam_mulai": "15:30",
+    "jam_selesai": "17:00",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ERAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "FIS",
+    "mapel": "Fisika",
+    "guru_nama": "MARLINA ERMIATI, S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "TAUFIQ QURROHMAN, S.Kom."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SARWATUN NISA, S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "GEO",
+    "mapel": "Geografi",
+    "guru_nama": "SRI SUDARSIH, S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "SOS",
+    "mapel": "Sosiologi",
+    "guru_nama": "ERAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "DIAN NURHIDAYATI, S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "DIANA NILAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "MAGFIROH, S.PdI."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "FIS",
+    "mapel": "Fisika",
+    "guru_nama": "MARLINA ERMIATI, S.Pd."
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "PUJO KUSWORO, S.Pd"
+  },
+  {
+    "kelas": "XII 5",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SUPRIYADI, S.Pd."
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SUPARNO, S.E."
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "PUJO KUSWORO, S.Pd"
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "SRI KUSTIANINGSIH, S.Pd."
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SUPARNO, S.E."
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SUPARNO, S.E."
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "MAGFIROH, S.PdI."
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DIDIK SUKOCO, S.Pd"
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "Drs. S. JUNAEDI, M.Pd."
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SUPARNO, S.E."
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SUPARNO, S.E."
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "DIANA NILAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "DIAN NURHIDAYATI, S.Pd."
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SUPARNO, S.E."
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SUPARNO, S.E."
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIFATUN KASANAH, S.Pd."
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "SETYO BUDIYONO, S.Pd."
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "Dra. BUDI HARTINI"
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "SUPARNO, S.E."
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DIDIK SUKOCO, S.Pd"
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "BURHANUDIN K., S.Pd."
+  },
+  {
+    "kelas": "XII 6",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "Drs. S. JUNAEDI, M.Pd."
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "YUNITA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "Drs. S. JUNAEDI, M.Pd."
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DIDIK SUKOCO, S.Pd"
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "YUNITA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "YUNITA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "DIANA NILAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "Drs. S. JUNAEDI, M.Pd."
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "Dra. BUDI HARTINI"
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "YUNITA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "YUNITA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "SULISTYOWATI, S.Kom"
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "BURHANUDIN K., S.Pd."
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "YUNITA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "YUNITA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "PUJO KUSWORO, S.Pd"
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DIDIK SUKOCO, S.Pd"
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIFATUN KASANAH, S.Pd."
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "EKO",
+    "mapel": "Ekonomi",
+    "guru_nama": "YUNITA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "MAGFIROH, S.PdI."
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "MUHIBBIN, S.Pd"
+  },
+  {
+    "kelas": "XII 7",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "DIAN NURHIDAYATI, S.Pd."
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "SULISTYOWATI, S.Kom"
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "BHARA MADA OKTAVIARDI, S.Pd."
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "MUHIBBIN, S.Pd"
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "SULISTYOWATI, S.Kom"
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "GALIH SATRIA PERMADI, S.Kom"
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "SELVIA ARRAUDHATUN N., S.Pd."
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "BURHANUDIN K., S.Pd."
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "SUPRIYADI, S.Pd."
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "SULISTYOWATI, S.Kom"
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "SULISTYOWATI, S.Kom"
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "Drs. S. JUNAEDI, M.Pd."
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "SETYO BUDIYONO, S.Pd."
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "GALIH SATRIA PERMADI, S.Kom"
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "SULISTYOWATI, S.Kom"
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "Drs. S. JUNAEDI, M.Pd."
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "SELVIA ARRAUDHATUN N., S.Pd."
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. MASRURI, S.PdI."
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "SULISTYOWATI, S.Kom"
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "DIAN NURHIDAYATI, S.Pd."
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "DIANA NILAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 8",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIFATUN KASANAH, S.Pd."
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "MOCH ABU CHOIR, S.Kom"
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIFATUN KASANAH, S.Pd."
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "BURHANUDIN K., S.Pd."
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "GALIH SATRIA PERMADI, S.Kom"
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "MOCH ABU CHOIR, S.Kom"
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. MASRURI, S.PdI."
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DINA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "DIAN NURHIDAYATI, S.Pd."
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "MOCH ABU CHOIR, S.Kom"
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "MOCH ABU CHOIR, S.Kom"
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "NUR SOLIKIN, S.Kom"
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "Drs. S. JUNAEDI, M.Pd."
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "MOCH ABU CHOIR, S.Kom"
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "GALIH SATRIA PERMADI, S.Kom"
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "DIANA NILAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "Drs. S. JUNAEDI, M.Pd."
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "BHARA MADA OKTAVIARDI, S.Pd."
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "MOCH ABU CHOIR, S.Kom"
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "AZIS ROMADHON, S.Pd."
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DINA KURNIAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 9",
+    "hari": "Jumat",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "Dra. BUDI HARTINI"
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Senin",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "NUR ALIYAH, S.Pd."
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Senin",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DIDIK SUKOCO, S.Pd"
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Senin",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "Drs. S. JUNAEDI, M.Pd."
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Senin",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SUHARTI DIAH N., S.Pd."
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Selasa",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SUHARTI DIAH N., S.Pd."
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Selasa",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "Drs. S. JUNAEDI, M.Pd."
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Selasa",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BK",
+    "mapel": "BK",
+    "guru_nama": "AZIS ROMADHON, S.Pd."
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Selasa",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "SBD",
+    "mapel": "Seni Budaya",
+    "guru_nama": "DIANA NILAWATI, S.Pd."
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Selasa",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "BIN",
+    "mapel": "Bahasa Indonesia",
+    "guru_nama": "DIDIK SUKOCO, S.Pd"
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Selasa",
+    "urutan": 6,
+    "jam_mulai": "15:30",
+    "jam_selesai": "17:00",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "NUR ALIYAH, S.Pd."
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Rabu",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "GALIH SATRIA PERMADI, S.Kom"
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Rabu",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PPKN",
+    "mapel": "Pendidikan Pancasila",
+    "guru_nama": "DIAN NURHIDAYATI, S.Pd."
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Rabu",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "PKWU",
+    "mapel": "Prakarya & Kewirausahaan",
+    "guru_nama": "NUR SOLIKIN, S.Kom"
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Rabu",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SUHARTI DIAH N., S.Pd."
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Kamis",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "MTK",
+    "mapel": "Matematika",
+    "guru_nama": "SUHARTI DIAH N., S.Pd."
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Kamis",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PAI",
+    "mapel": "Pendidikan Agama",
+    "guru_nama": "M. MASRURI, S.PdI."
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Kamis",
+    "urutan": 3,
+    "jam_mulai": "10:15",
+    "jam_selesai": "11:45",
+    "kode_mapel": "BJW",
+    "mapel": "Bahasa Jawa",
+    "guru_nama": "ARIFATUN KASANAH, S.Pd."
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Kamis",
+    "urutan": 4,
+    "jam_mulai": "12:30",
+    "jam_selesai": "14:00",
+    "kode_mapel": "SEJ",
+    "mapel": "Sejarah",
+    "guru_nama": "BURHANUDIN K., S.Pd."
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Kamis",
+    "urutan": 5,
+    "jam_mulai": "14:00",
+    "jam_selesai": "15:30",
+    "kode_mapel": "INF",
+    "mapel": "Informatika",
+    "guru_nama": "GALIH SATRIA PERMADI, S.Kom"
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Jumat",
+    "urutan": 1,
+    "jam_mulai": "07:00",
+    "jam_selesai": "08:30",
+    "kode_mapel": "BIG",
+    "mapel": "Bahasa Inggris",
+    "guru_nama": "Dra. BUDI HARTINI"
+  },
+  {
+    "kelas": "XII 10",
+    "hari": "Jumat",
+    "urutan": 2,
+    "jam_mulai": "08:30",
+    "jam_selesai": "10:00",
+    "kode_mapel": "PJOK",
+    "mapel": "PJOK",
+    "guru_nama": "BHARA MADA OKTAVIARDI, S.Pd."
+  }
+]

@@ -1,0 +1,3913 @@
+{
+  "wali_kelas": {
+    "X 1": "ERAWATI, S.Pd.",
+    "X 2": "TRI HENI AGUSTINA, S.Kom.",
+    "X 3": "NUR ROHMAH, S.Pd.",
+    "X 4": "MARLINA ERMIATI, S.Pd.",
+    "X 5": "SRI NUR AENI, S.Pd.",
+    "X 6": "M. MASRURI, S.PdI.",
+    "X 7": "AGUSTIN SUMARLINA, S.Pd.",
+    "X 8": "SUPARNO, S.E.",
+    "X 9": "ARIS NURWANTO, S.Pd.",
+    "X 10": "ARI SUPRIHATININGSIH, S.Pd., M.Pd.",
+    "XI 1": "MUCHLAS, S.S",
+    "XI 2": "ROSSY CHANDRA HERANATA, S.Pd",
+    "XI 3": "BHARA MADA OKTAVIARDI, S.Pd.",
+    "XI 4": "MAGFIROH, S.PdI.",
+    "XI 5": "ANGGRAETA WEKO H., S.Pd.",
+    "XI 7": "PITAYANI, S.Pd.",
+    "XI 8": "LATRIANINGSIH, S.Pd.",
+    "XI 9": "PUJO KUSWORO, S.Pd",
+    "XI 10": "SITI NUR ISMA, S.Pd.",
+    "XII 1": "MOCH ABU CHOIR, S.Kom",
+    "XII 2": "SARWATUN NISA, S.Pd.",
+    "XII 3": "SELVIA ARRAUDHATUN N., S.Pd.",
+    "XII 4": "BURHANUDIN K., S.Pd.",
+    "XII 5": "DIAN NURHIDAYATI, S.Pd.",
+    "XII 6": "DIDIK SUKOCO, S.Pd",
+    "XII 7": "SULISTYOWATI, S.Kom",
+    "XII 8": "SUPRIYADI, S.Pd.",
+    "XII 9": "DINA KURNIAWATI, S.Pd.",
+    "XII 10": "DIANA NILAWATI, S.Pd."
+  },
+  "jadwal": [
+    {
+      "kelas": "X 1",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "Geografi",
+      "kode": "GEO"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Fisika",
+      "kode": "FIS"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "KKA",
+      "kode": "KKA"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "X 1",
+      "hari": "Jumat",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Fisika",
+      "kode": "FIS"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "KKA",
+      "kode": "KKA"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Kamis",
+      "order": 5,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Geografi",
+      "kode": "GEO"
+    },
+    {
+      "kelas": "X 2",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Fisika",
+      "kode": "FIS"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Geografi",
+      "kode": "GEO"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "KKA",
+      "kode": "KKA"
+    },
+    {
+      "kelas": "X 3",
+      "hari": "Jumat",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Fisika",
+      "kode": "FIS"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "KKA",
+      "kode": "KKA"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Geografi",
+      "kode": "GEO"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Kamis",
+      "order": 5,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "X 4",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "KKA",
+      "kode": "KKA"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Selasa",
+      "order": 5,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Fisika",
+      "kode": "FIS"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "X 5",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Geografi",
+      "kode": "GEO"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Fisika",
+      "kode": "FIS"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Selasa",
+      "order": 5,
+      "mapel": "KKA",
+      "kode": "KKA"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Geografi",
+      "kode": "GEO"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "X 6",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "Fisika",
+      "kode": "FIS"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Geografi",
+      "kode": "GEO"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "KKA",
+      "kode": "KKA"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "X 7",
+      "hari": "Jumat",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "KKA",
+      "kode": "KKA"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Selasa",
+      "order": 5,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Fisika",
+      "kode": "FIS"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Geografi",
+      "kode": "GEO"
+    },
+    {
+      "kelas": "X 8",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "KKA",
+      "kode": "KKA"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Fisika",
+      "kode": "FIS"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Geografi",
+      "kode": "GEO"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 9",
+      "hari": "Jumat",
+      "order": 3,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Fisika",
+      "kode": "FIS"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "KKA",
+      "kode": "KKA"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Geografi",
+      "kode": "GEO"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Kamis",
+      "order": 5,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "X 10",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "XI 1",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 1",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Fisika",
+      "kode": "FIS"
+    },
+    {
+      "kelas": "XI 1",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XI 1",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 1",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XI 1",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XI 1",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XI 1",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Fisika",
+      "kode": "FIS"
+    },
+    {
+      "kelas": "XI 1",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XI 1",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 1",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XI 1",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XI 1",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Selasa",
+      "order": 5,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 2",
+      "hari": "Jumat",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Selasa",
+      "order": 5,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Kamis",
+      "order": 5,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 3",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Kamis",
+      "order": 5,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 4",
+      "hari": "Jumat",
+      "order": 3,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Selasa",
+      "order": 5,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Kamis",
+      "order": 5,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XI 5",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Kamis",
+      "order": 5,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XI 6",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Selasa",
+      "order": 5,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Kamis",
+      "order": 5,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XI 7",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Selasa",
+      "order": 5,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 8",
+      "hari": "Jumat",
+      "order": 3,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XI 9",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XI 9",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XI 9",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XI 9",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 9",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XI 9",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 9",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XI 9",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XI 9",
+      "hari": "Selasa",
+      "order": 5,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XI 9",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 9",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XI 9",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XI 9",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 9",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 9",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XI 9",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XI 10",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 10",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XI 10",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 10",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 10",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XI 10",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 10",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 10",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XI 10",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XI 10",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 10",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 10",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XI 10",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XI 10",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 10",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XI 10",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XI 10",
+      "hari": "Jumat",
+      "order": 3,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Selasa",
+      "order": 5,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Kamis",
+      "order": 5,
+      "mapel": "Kimia",
+      "kode": "KIM"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 1",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Kamis",
+      "order": 5,
+      "mapel": "Biologi",
+      "kode": "BIO"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XII 2",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Selasa",
+      "order": 5,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Kamis",
+      "order": 5,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XII 3",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 4",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 4",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XII 4",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 4",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 4",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XII 4",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XII 4",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 4",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XII 4",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 4",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 4",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XII 4",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 4",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 4",
+      "hari": "Kamis",
+      "order": 5,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 4",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 4",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XII 4",
+      "hari": "Jumat",
+      "order": 3,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Geografi",
+      "kode": "GEO"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Selasa",
+      "order": 5,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Fisika",
+      "kode": "FIS"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Geografi",
+      "kode": "GEO"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Sosiologi",
+      "kode": "SOS"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Kamis",
+      "order": 5,
+      "mapel": "Fisika",
+      "kode": "FIS"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XII 5",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Selasa",
+      "order": 5,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Rabu",
+      "order": 4,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XII 6",
+      "hari": "Jumat",
+      "order": 3,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Selasa",
+      "order": 5,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Kamis",
+      "order": 5,
+      "mapel": "Ekonomi",
+      "kode": "EKO"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XII 7",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Selasa",
+      "order": 5,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Kamis",
+      "order": 5,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XII 8",
+      "hari": "Jumat",
+      "order": 3,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Selasa",
+      "order": 5,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Kamis",
+      "order": 5,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 9",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Senin",
+      "order": 1,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Senin",
+      "order": 2,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Senin",
+      "order": 3,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Senin",
+      "order": 4,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Selasa",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Selasa",
+      "order": 2,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Selasa",
+      "order": 3,
+      "mapel": "Seni Budaya",
+      "kode": "SBD"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Selasa",
+      "order": 4,
+      "mapel": "B. Indonesia",
+      "kode": "BIN"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Selasa",
+      "order": 5,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Rabu",
+      "order": 1,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Rabu",
+      "order": 2,
+      "mapel": "Pend. Pancasila",
+      "kode": "PPKN"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Rabu",
+      "order": 3,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Kamis",
+      "order": 1,
+      "mapel": "Matematika",
+      "kode": "MTK"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Kamis",
+      "order": 2,
+      "mapel": "Pend. Agama",
+      "kode": "PAI"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Kamis",
+      "order": 3,
+      "mapel": "Bahasa Jawa",
+      "kode": "BJW"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Kamis",
+      "order": 4,
+      "mapel": "Sejarah",
+      "kode": "SEJ"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Kamis",
+      "order": 5,
+      "mapel": "Informatika",
+      "kode": "INF"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Jumat",
+      "order": 1,
+      "mapel": "B. Inggris",
+      "kode": "BIG"
+    },
+    {
+      "kelas": "XII 10",
+      "hari": "Jumat",
+      "order": 2,
+      "mapel": "PJOK",
+      "kode": "PJOK"
+    }
+  ]
+}
